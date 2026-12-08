@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>첫 10분 · 개인정보 유출 문자를 받았을 때 하는 일</title>
+<meta name="description" content="개인정보 유출 문자를 받으셨나요? 털린 항목만 고르면 지금 할 일을 순서대로 알려 드립니다. 무료 공식 서비스부터 안내합니다.">
+<link rel="canonical" href="https://cheot10.kr/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="첫 10분 · 개인정보 유출 문자를 받았을 때 하는 일">
+<meta property="og:description" content="털린 항목만 고르면 지금 할 일을 순서대로. 무료 공식 서비스부터 안내합니다.">
+<meta property="og:url" content="https://cheot10.kr/">
+<meta property="og:locale" content="ko_KR">
+<meta name="theme-color" content="#1f5eff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5eff'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3E10%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"첫 10분","url":"https://cheot10.kr/","inLanguage":"ko-KR","description":"개인정보 유출 문자를 받았을 때 털린 항목별로 할 일을 순서대로 안내하는 사이트"}</script>
+<style>
+:root{--ink:#1d2433;--sub:#5b6474;--line:#e3e6ec;--bg:#f6f7f9;--card:#fff;--main:#1f5eff;--main2:#e8efff;--red:#d93025;--red2:#fdecea;--ok:#137333;--ok2:#e6f4ea;--amber:#8a5a00;--amber2:#fff4d6}
+*{box-sizing:border-box}
+html{font-size:17px}
+html.big{font-size:21px}
+body{margin:0;font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;word-break:keep-all}
+a{color:var(--main)}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:-.5px}
+.logo span{color:var(--main)}
+.logo small{display:block;font-size:.72rem;font-weight:400;color:var(--sub);letter-spacing:0}
+.big-btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 12px;font-size:.85rem;cursor:pointer}
+nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:8px}
+nav button{flex:none;border:0;background:none;padding:8px 12px;border-radius:999px;font-size:.92rem;cursor:pointer;color:var(--sub)}
+nav button.on{background:var(--main2);color:var(--main);font-weight:700}
+main{padding:22px 0 60px}
+section.page{display:none}
+section.page.on{display:block}
+h1{font-size:1.75rem;line-height:1.35;margin:.2em 0 .4em;letter-spacing:-.5px}
+h2{font-size:1.3rem;margin:1.6em 0 .6em}
+h3{font-size:1.08rem;margin:.2em 0 .3em}
+.lead{color:var(--sub);font-size:1.05rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:12px 0}
+.hero{background:linear-gradient(135deg,#1f5eff,#3b7bff);color:#fff;border:0}
+.hero .lead{color:#e6edff}
+.cta{display:inline-block;background:var(--main);color:#fff;border:0;border-radius:12px;padding:13px 20px;font-size:1.05rem;font-weight:700;cursor:pointer;text-decoration:none}
+.hero .cta{background:#fff;color:var(--main)}
+.ghost{background:#fff;color:var(--main);border:1px solid var(--main)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 8px;border-radius:999px;background:#eef0f4;color:#3c4453;margin:2px 3px 2px 0}
+.tag.r{background:var(--red2);color:var(--red)}
+.tag.a{background:var(--amber2);color:var(--amber)}
+.tag.g{background:var(--ok2);color:var(--ok)}
+.muted{color:var(--sub);font-size:.88rem}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.pick label{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;cursor:pointer}
+.pick input{width:22px;height:22px;margin-top:2px;flex:none}
+.pick label.on{border-color:var(--main);background:var(--main2)}
+.step-n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--main);color:#fff;align-items:center;justify-content:center;font-weight:700;font-size:.85rem;margin-right:6px}
+ol.todo{list-style:none;padding:0;margin:0}
+ol.todo li{border:1px solid var(--line);border-radius:12px;padding:14px;margin:8px 0;background:#fff}
+ol.todo li.urgent{border-color:var(--red);background:var(--red2)}
+ol.todo li .meta{font-size:.82rem;color:var(--sub)}
+ol.todo li input{width:20px;height:20px;vertical-align:-4px;margin-right:6px}
+ol.todo li.done{opacity:.55}
+.alert{border-left:5px solid var(--red);background:var(--red2);padding:12px 14px;border-radius:8px}
+.note{border-left:5px solid var(--amber);background:var(--amber2);padding:12px 14px;border-radius:8px}
+.okbox{border-left:5px solid var(--ok);background:var(--ok2);padding:12px 14px;border-radius:8px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:.9rem}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+th{background:#f0f2f6;font-weight:700}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.ad{border:1px dashed #b9c2d3;border-radius:12px;padding:14px;background:#fbfcfe}
+.ad .lbl{font-size:.78rem;font-weight:700;color:#fff;background:#6b7280;border-radius:6px;padding:2px 8px;display:inline-block;margin-bottom:6px}
+footer{border-top:1px solid var(--line);background:#fff;padding:20px 0;font-size:.82rem;color:var(--sub)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1d2433;color:#fff;padding:10px 16px;border-radius:10px;display:none;z-index:9}
+.kbd{font-weight:800;color:var(--main)}
+@media print{header,nav,footer,.noprint{display:none!important}section.page{display:none!important}section.page.print{display:block!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <div class="logo">첫 <span>10분</span><small>유출 문자를 받았을 때 하는 일</small></div>
+   <button class="big-btn" id="bigBtn" aria-pressed="false">글씨 크게</button>
+  </div>
+  <nav id="nav">
+   <button data-p="home" class="on">처음</button>
+   <button data-p="check">내 상황 진단</button>
+   <button data-p="case">사고별 대응</button>
+   <button data-p="guide">10분 순서</button>
+   <button data-p="tools">비밀번호 도구</button>
+   <button data-p="log">유출 일지</button>
+   <button data-p="rule">운영 원칙</button>
+  </nav>
+ </div>
+</header>
+
+<main class="wrap">
+
+<!-- 처음 -->
+<section class="page on" id="p-home">
+ <div class="card hero">
+  <h1>"고객님의 개인정보가 유출되었습니다"<br>문자를 받으셨나요?</h1>
+  <p class="lead">당황하지 않으셔도 됩니다. 털린 항목만 고르시면, 지금 할 일을 순서대로 알려 드립니다. 대부분 무료 공식 서비스로 끝납니다.</p>
+  <div class="row"><button class="cta" data-go="check">털린 항목 고르기</button><button class="cta ghost" data-go="guide" style="background:transparent;color:#fff;border-color:#fff">10분 순서 먼저 보기</button></div>
+ </div>
+
+ <div class="alert"><b>이미 돈이 빠져나갔거나, 모르는 대출·휴대폰 개통 문자를 받으셨다면</b><br>
+ 이 화면을 닫고 지금 바로 <span class="kbd">112</span> 또는 거래하는 금융회사 고객센터에 전화해 지급정지를 요청하세요. 금융 피해 상담은 <span class="kbd">1332</span>(금융감독원)입니다.</div>
+
+ <h2>이번 주 많이 묻는 사고</h2>
+ <div class="grid" id="homeCases"></div>
+
+ <h2>이 사이트가 하는 일</h2>
+ <div class="grid">
+  <div class="card"><h3><span class="step-n">1</span>털린 항목 고르기</h3><p class="muted">회사 안내 문자에 적힌 항목(이름, 휴대폰, 주소, 비밀번호 등)만 고르면 됩니다.</p></div>
+  <div class="card"><h3><span class="step-n">2</span>할 일 순서 받기</h3><p class="muted">급한 것부터, 무료 공식 서비스부터 순서대로 드립니다. 각 일에 걸리는 시간도 적었습니다.</p></div>
+  <div class="card"><h3><span class="step-n">3</span>부모님께 보내기</h3><p class="muted">할 일 목록을 글자로 복사해 가족 단톡방에 바로 붙여 넣을 수 있습니다.</p></div>
+ </div>
+ <p class="muted">이 진단은 휴대폰·PC 화면 안에서만 계산됩니다. 고르신 항목, 이름, 연락처를 어디에도 보내거나 저장하지 않습니다.</p>
+</section>
+
+<!-- 진단 -->
+<section class="page" id="p-check">
+ <h1>내 상황 진단</h1>
+ <p class="lead">회사가 보낸 유출 안내 문자나 공지에 적힌 항목을 모두 골라 주세요. 모르면 "잘 모르겠어요"를 고르세요.</p>
+
+ <div class="card">
+  <h3>1. 이미 이상한 일이 생겼나요?</h3>
+  <div class="pick" id="pickEmerg"></div>
+ </div>
+ <div class="card">
+  <h3>2. 털린 항목 (여러 개 고를 수 있어요)</h3>
+  <div class="pick" id="pickItems"></div>
+ </div>
+ <div class="card">
+  <h3>3. 누구 것을 확인하시나요?</h3>
+  <div class="pick" id="pickWho"></div>
+ </div>
+ <div class="row noprint"><button class="cta" id="runBtn">할 일 순서 보기</button><button class="cta ghost" id="resetBtn">다시 고르기</button></div>
+
+ <div id="result" style="display:none">
+  <h2 id="resTitle">지금 할 일</h2>
+  <div id="resSummary" class="okbox"></div>
+  <ol class="todo" id="resList"></ol>
+  <div id="resAd"></div>
+  <div class="row noprint" style="margin-top:12px">
+   <button class="cta" id="copyBtn">가족 단톡방용 글로 복사</button>
+   <button class="cta ghost" id="printBtn">인쇄하기</button>
+  </div>
+  <p class="muted">모든 안내는 정부·공공기관 공개 안내를 기준으로 정리했습니다. 기관 서비스의 세부 절차는 바뀔 수 있으니 각 기관 화면의 안내를 우선해 주세요.</p>
+ </div>
+</section>
+
+<!-- 사고별 대응 -->
+<section class="page" id="p-case">
+ <h1>사고별 대응</h1>
+ <p class="lead">회사마다 털린 항목이 다르니, 할 일도 다릅니다. 사고를 고르시면 그 사고에 맞는 순서를 보여 드립니다.</p>
+ <div class="row" id="caseTabs" style="margin:10px 0"></div>
+ <div id="caseBody"></div>
+</section>
+
+<!-- 10분 순서 -->
+<section class="page" id="p-guide">
+ <h1>유출 문자를 받았을 때, 첫 10분</h1>
+ <p class="lead">무엇이 털렸든 아래 순서는 공통입니다. 위에서부터 차례로 하세요.</p>
+ <ol class="todo">
+  <li><span class="step-n">1</span><b>문자 속 링크는 누르지 않습니다.</b> (0분)<br><span class="muted">"보상 신청", "피해 확인" 문자를 사칭한 2차 사기가 뒤따릅니다. 회사 공지는 회사 앱이나 직접 검색한 홈페이지에서 확인하세요.</span></li>
+  <li><span class="step-n">2</span><b>털린 항목을 확인합니다.</b> (2분)<br><span class="muted">회사 홈페이지 공지에서 "유출 항목"을 찾습니다. 비밀번호·주민번호·계좌번호가 있는지가 가장 중요합니다.</span></li>
+  <li><span class="step-n">3</span><b>비밀번호가 포함됐으면 바로 바꿉니다.</b> (3분)<br><span class="muted">암호화됐다고 해도 바꾸는 편이 안전합니다. 같은 비밀번호를 쓰는 다른 사이트도 함께 바꿉니다.</span></li>
+  <li><span class="step-n">4</span><b>내 계정이 이미 떠돌고 있는지 조회합니다.</b> (3분)<br><span class="muted"><a href="https://kidc.eprivacy.go.kr/" target="_blank" rel="noopener">털린 내 정보 찾기</a> (개인정보보호위원회·한국인터넷진흥원 운영, 무료)</span></li>
+  <li><span class="step-n">5</span><b>주민번호·신분증이 털렸으면 금융 명의도용을 막습니다.</b> (5분)<br><span class="muted"><a href="https://pd.fss.or.kr/" target="_blank" rel="noopener">개인정보노출자 사고예방시스템</a>(금융감독원)에 등록하고, <a href="https://www.msafer.or.kr/" target="_blank" rel="noopener">명의도용방지서비스 엠세이퍼</a>에서 휴대폰 신규 개통을 막습니다.</span></li>
+  <li><span class="step-n">6</span><b>모르는 전화·문자에 "확인"해 주지 않습니다.</b> (계속)<br><span class="muted">회사·검찰·금융감독원을 사칭해 털린 정보를 읊으며 믿게 만듭니다. 끊고, 공식 번호로 직접 다시 거세요.</span></li>
+ </ol>
+ <div class="note">헷갈리면 국번 없이 <b>118</b>(한국인터넷진흥원 개인정보 상담)에 전화하세요. 금융 피해가 걱정되면 <b>1332</b>(금융감독원)입니다.</div>
+ <p><button class="cta" data-go="check">내 상황에 맞게 다시 보기</button></p>
+</section>
+
+<!-- 도구 -->
+<section class="page" id="p-tools">
+ <h1>비밀번호를 사이트마다 다르게 쓰는 방법</h1>
+ <p class="lead">유출 피해가 커지는 가장 흔한 이유는 같은 비밀번호를 여러 곳에 쓰는 것입니다. 비밀번호 관리 도구를 쓰면 하나만 외우면 됩니다.</p>
+
+ <div class="okbox"><b>먼저, 무료로 할 수 있는 것</b><br>
+ 휴대폰과 브라우저에 들어 있는 비밀번호 저장 기능(구글 비밀번호 관리자, 애플 암호 앱)만으로도 시작할 수 있습니다. 돈을 내지 않아도 됩니다.</div>
+
+ <h2>더 편하게 쓰고 싶다면: 도구 비교</h2>
+ <div class="ad"><span class="lbl">광고 · 제휴 안내</span><br>
+ 지금 이 페이지의 링크는 모두 각 회사 공식 홈페이지로 바로 연결되며, 제휴 링크가 없습니다. 앞으로 제휴 링크를 넣게 되면 이 자리와 해당 링크 옆에 먼저 표시하겠습니다. 추천 순서는 수수료가 아니라 아래 기준(무료로 쓸 수 있는 범위, 가족과 함께 쓰기)으로 정했습니다.</div>
+ <div class="tbl" style="margin-top:10px">
+ <table>
+  <tr><th>도구</th><th>무료로 쓰는 범위</th><th>가족과 함께</th><th>이런 분께</th><th>확인일</th></tr>
+  <tr><td><b>Bitwarden</b></td><td>무료 플랜에서 비밀번호 개수·기기 수 제한 없음</td><td>가족 플랜 최대 6명 (연 $47.88)</td><td>돈 안 들이고 제대로 시작하고 싶은 분</td><td>2026-12-08 공식 요금 화면</td></tr>
+  <tr><td><b>NordPass</b></td><td>무료 플랜 있음. 단, 한 번에 한 기기에서만 로그인 상태 유지</td><td>가족 플랜 6명</td><td>유출 알림(유료)까지 한 번에 쓰고 싶은 분</td><td>2026-12-08 공식 도움말</td></tr>
+  <tr><td><b>1Password</b></td><td>무료 플랜 없음. 14일 무료 체험</td><td>가족 플랜 5명 (첫해 월 $4.49, 정가 $5.99, 연 결제)</td><td>가족 모두에게 쉽게 깔아 주고 싶은 분</td><td>2026-12-08 공식 요금 화면</td></tr>
+ </table>
+ </div>
+ <p class="muted">가격은 미국 달러 기준이며 세금과 환율, 앱 마켓 결제 여부에 따라 달라질 수 있습니다. 가입 전 공식 화면에서 꼭 다시 확인하세요.</p>
+ <div class="row">
+  <a class="cta ghost" href="https://bitwarden.com/pricing" target="_blank" rel="noopener">Bitwarden 공식 요금</a>
+  <a class="cta ghost" href="https://nordpass.com/plans/" target="_blank" rel="noopener">NordPass 공식 요금</a>
+  <a class="cta ghost" href="https://1password.com/pricing/password-manager" target="_blank" rel="noopener">1Password 공식 요금</a>
+ </div>
+</section>
+
+<!-- 유출 일지 -->
+<section class="page" id="p-log">
+ <h1>최근 유출 일지</h1>
+ <p class="lead">언론 보도와 회사 공지를 기준으로, "무엇이 털렸는지"를 항목별로 정리했습니다. 항목을 누르면 그 조합으로 진단이 바로 열립니다.</p>
+ <div class="tbl"><table id="logTable"></table></div>
+ <p class="muted">피해 규모는 공지·보도 시점에 따라 달라집니다. 보도마다 숫자가 다르면 둘 다 적었습니다.</p>
+</section>
+
+<!-- 운영 원칙 -->
+<section class="page" id="p-rule">
+ <h1>운영 원칙</h1>
+ <div class="card"><h3>1. 무료 공식 조치가 먼저입니다</h3><p class="muted">할 일 목록은 언제나 정부·공공기관·해당 회사의 무료 조치부터 보여 드립니다. 유료 도구는 그다음, 그리고 필요한 경우에만 하나 보여 드립니다.</p></div>
+ <div class="card"><h3>2. 겁주지 않습니다</h3><p class="muted">"지금 안 하면 큰일 난다" 같은 문장을 쓰지 않습니다. 털린 항목에 따라 실제로 필요한 일만 안내합니다. 휴대폰 번호만 털렸다면, 할 일도 그만큼 적습니다.</p></div>
+ <div class="card"><h3>3. 광고는 광고라고 씁니다</h3><p class="muted">제휴 링크가 있는 곳에는 링크보다 먼저 "광고·제휴" 표시를 붙입니다. 제휴 링크에는 검색엔진용 sponsored 표시를 답니다.</p></div>
+ <div class="card"><h3>4. 출처를 붙입니다</h3><p class="muted">사고 정보마다 근거가 된 보도·공지와 확인일을 적습니다. 보도마다 숫자가 다르면 모두 적고, 확인이 덜 된 것은 그렇다고 씁니다.</p></div>
+ <div class="card"><h3>5. 여러분의 정보를 받지 않습니다</h3><p class="muted">진단은 화면 안에서만 계산되고, 고르신 항목은 서버로 가지 않습니다. 이름·연락처를 묻지 않습니다.</p></div>
+ <div class="card"><h3>6. 고칠 곳은 바로 고칩니다</h3><p class="muted">기관 절차가 바뀌거나 회사가 공지를 고치면, 해당 페이지에 고친 날짜와 함께 반영합니다.</p></div>
+ <div class="card"><h3>개인정보 안내</h3><p class="muted">이 사이트는 회원가입, 문의 양식, 분석 도구, 광고 쿠키가 없습니다. 진단에서 고르신 항목은 기기 밖으로 나가지 않습니다. 사이트는 GitHub Pages에서 운영되며, 호스팅 업체가 보안과 서비스 운영을 위해 접속 기록(IP 주소 등)을 처리할 수 있습니다.</p></div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <p><b>첫 10분</b> · 개인정보 유출 대응 안내 · 정리 기준일 2026-12-08</p>
+  <p>이 사이트는 정부기관이 아닙니다. 법률·금융 상담이 필요하면 개인정보침해 신고센터 118, 금융감독원 1332, 개인정보 분쟁조정위원회 1833-6972에 문의하세요. 현재 제휴 링크는 없으며, 생기면 해당 위치에 먼저 표시합니다.</p>
+  <p>이 사이트는 이름·연락처를 받지 않고, 분석 도구나 광고 쿠키를 쓰지 않습니다. 진단은 여러분의 기기 화면 안에서만 계산됩니다.</p>
+ </div>
+</footer>
+<div class="toast" id="toast">복사했어요</div>
+
+<script>
+// ---------- 데이터 ----------
+const LINKS={
+ kidc:{n:"털린 내 정보 찾기",u:"https://kidc.eprivacy.go.kr/",by:"개인정보보호위원회·한국인터넷진흥원"},
+ pd:{n:"개인정보노출자 사고예방시스템",u:"https://pd.fss.or.kr/",by:"금융감독원"},
+ msafer:{n:"명의도용방지서비스 엠세이퍼",u:"https://www.msafer.or.kr/",by:"한국정보통신진흥협회"},
+ payinfo:{n:"계좌정보통합관리서비스(내계좌 한눈에·내계좌 지급정지)",u:"https://www.payinfo.or.kr/",by:"금융결제원"},
+ eprivacy:{n:"e프라이버시 클린서비스(가입 사이트 조회·탈퇴)",u:"https://www.eprivacy.go.kr/",by:"개인정보보호위원회"},
+ gov24:{n:"정부24 주민등록증 분실신고",u:"https://www.gov.kr/",by:"행정안전부"},
+ drive:{n:"운전면허증 분실신고",u:"https://www.safedriving.or.kr/",by:"도로교통공단"},
+ k118:{n:"118 상담(전화·채팅)",u:"https://www.kisa.or.kr/118",by:"한국인터넷진흥원"},
+ voice:{n:"보이스피싱 지킴이",u:"https://www.fss.or.kr/fss/main/sub1voice.do?menuNo=200012",by:"금융감독원"}
+};
+const EMERG=[
+ {id:"money",t:"돈이 빠져나갔어요"},
+ {id:"loan",t:"모르는 대출·카드·계좌 개설 안내를 받았어요"},
+ {id:"phone",t:"모르는 휴대폰 개통 문자를 받았어요"},
+ {id:"call",t:"회사·기관이라며 털린 정보를 아는 전화를 받았어요"},
+ {id:"none",t:"아직 아무 일 없어요"}
+];
+const ITEMS=[
+ {id:"pw",t:"아이디·비밀번호",d:"암호화됐다고 해도 포함"},
+ {id:"rrn",t:"주민등록번호",d:"생년월일만이면 아래 '이름·생년월일'"},
+ {id:"idcard",t:"신분증 사진",d:"본인인증 셀카 포함"},
+ {id:"acct",t:"계좌번호",d:""},
+ {id:"card",t:"카드번호",d:"일부만이라도"},
+ {id:"phone",t:"휴대폰 번호",d:""},
+ {id:"email",t:"이메일 주소",d:""},
+ {id:"addr",t:"주소",d:""},
+ {id:"name",t:"이름·생년월일",d:""},
+ {id:"health",t:"진료·상담 기록",d:"민감한 기록"},
+ {id:"contacts",t:"내 연락처 목록·대화",d:"지인 번호, 채팅"},
+ {id:"unknown",t:"잘 모르겠어요",d:"공지 확인부터"}
+];
+const WHO=[{id:"me",t:"제 것"},{id:"parent",t:"부모님 것"},{id:"child",t:"자녀 것"}];
+
+// 할 일 사전: p=우선순위(작을수록 먼저), m=분
+const ACT={
+ e_stop:{p:1,m:3,u:1,t:"112 또는 거래 금융회사 고객센터에 전화해 지급정지를 요청하세요",h:"돈이 빠져나간 계좌, 모르는 대출이 생긴 금융회사가 먼저입니다. 상담은 1332(금융감독원).",l:["voice"]},
+ e_payinfo:{p:2,m:5,u:1,t:"내 명의 모든 계좌를 한 번에 지급정지하세요",h:"'내계좌 지급정지'로 본인 명의 계좌를 일괄로 막을 수 있습니다. 모르는 계좌·대출이 있는지도 '내계좌 한눈에'로 봅니다.",l:["payinfo"]},
+ e_phone:{p:2,m:5,u:1,t:"통신사에 명의도용 개통 신고와 회선 해지를 요청하세요",h:"엠세이퍼에서 내 명의로 개통된 휴대폰 목록을 확인할 수 있습니다.",l:["msafer"]},
+ e_call:{p:3,m:1,u:1,t:"통화를 끊고, 공식 대표번호로 직접 다시 거세요",h:"검찰·금융감독원·회사는 전화로 돈 이체, 앱 설치, 인증번호를 요구하지 않습니다. 이미 앱을 깔았거나 돈을 보냈다면 112.",l:["voice"]},
+ notice:{p:4,m:2,t:"회사 공지에서 털린 항목과 보상 안내를 확인하세요",h:"문자 속 링크 대신, 회사 앱이나 직접 검색한 홈페이지 공지를 보세요. '보상 신청' 문자를 사칭한 사기가 뒤따릅니다."},
+ pw_change:{p:5,m:3,t:"털린 사이트 비밀번호를 지금 바꾸세요",h:"암호화돼 있어도 바꾸는 편이 안전합니다. 로그인 2단계 인증(문자·앱 인증)도 켜 주세요."},
+ pw_reuse:{p:6,m:10,t:"같은 비밀번호를 쓰는 다른 사이트도 모두 바꾸세요",h:"특히 이메일, 은행, 쇼핑몰. 피해가 커지는 가장 흔한 길입니다.",ad:1},
+ kidc:{p:7,m:3,t:"내 계정이 불법 유통 중인지 무료로 조회하세요",h:"아이디(이메일)와 비밀번호로 조회합니다. 본인인증이 필요합니다.",l:["kidc"]},
+ pd:{p:5,m:5,t:"금융 명의도용 방지 등록을 하세요",h:"등록하면 내 명의로 새 계좌·카드·대출을 만들 때 금융회사가 본인 확인을 강화합니다. 나중에 해제할 수 있습니다.",l:["pd"]},
+ msafer:{p:6,m:3,t:"내 명의 휴대폰 신규 개통을 막으세요",h:"엠세이퍼에서 가입 현황을 확인하고 신규 개통 제한을 신청합니다.",l:["msafer"]},
+ idlost:{p:6,m:5,t:"신분증 분실신고 후 재발급을 검토하세요",h:"주민등록증은 정부24나 주민센터, 운전면허증은 도로교통공단에서 합니다.",l:["gov24","drive"]},
+ acct_alert:{p:8,m:3,t:"은행 앱에서 입출금 알림을 켜세요",h:"계좌번호만으로는 돈을 빼 갈 수 없지만, 이상 거래를 빨리 알아채는 것이 중요합니다. 모르는 계좌·대출이 있는지도 한 번 보세요.",l:["payinfo"]},
+ card:{p:7,m:5,t:"카드사에 전화해 재발급과 해외결제 차단을 문의하세요",h:"결제 알림 문자를 켜 두세요. 모르는 결제는 바로 카드사에 이의제기합니다."},
+ smish:{p:9,m:1,t:"택배·보상·환급 문자 속 링크는 누르지 마세요",h:"휴대폰 번호가 털리면 사칭 문자가 늘어납니다. 의심 문자는 118로 상담하거나 그냥 지우세요.",l:["k118"]},
+ mail:{p:9,m:2,t:"'계정 정지·보안 확인' 메일 속 링크로 로그인하지 마세요",h:"이메일 계정 자체의 비밀번호와 2단계 인증부터 점검하세요."},
+ addr:{p:10,m:1,t:"집으로 오는 등기·택배 사칭 연락을 조심하세요",h:"주소만으로 할 일은 많지 않습니다. 모르는 방문·연락에 개인정보를 확인해 주지 마세요."},
+ sens:{p:8,m:2,t:"기록을 빌미로 한 협박·사칭 연락에 응하지 마세요",h:"돈을 요구하면 112. 피해 구제는 개인정보 분쟁조정위원회 1833-6972, 상담은 118.",l:["k118"]},
+ contacts:{p:8,m:2,t:"지인들에게 '내 이름으로 돈 부탁 오면 무시해 달라'고 알리세요",h:"털린 연락처로 지인 사칭 메시지가 갈 수 있습니다."},
+ eprivacy:{p:11,m:5,t:"안 쓰는 사이트는 탈퇴해 털릴 곳을 줄이세요",h:"본인확인 내역으로 가입 사이트를 조회하고 한꺼번에 탈퇴를 신청할 수 있습니다.",l:["eprivacy"]}
+};
+const MAP={
+ pw:["pw_change","pw_reuse","kidc"],
+ rrn:["pd","msafer"],
+ idcard:["idlost","pd","msafer"],
+ acct:["acct_alert","smish"],
+ card:["card"],
+ phone:["smish"],
+ email:["mail","kidc"],
+ addr:["addr"],
+ name:["smish"],
+ health:["sens"],
+ contacts:["contacts","smish"],
+ unknown:["smish"]
+};
+const EMAP={money:["e_stop","e_payinfo"],loan:["e_stop","e_payinfo","pd"],phone:["e_phone","msafer"],call:["e_call"]};
+
+const CASES=[
+ {id:"11st",name:"11번가",date:"2026-12-05 공지·보도",scale:"7,485명 (고객·판매자)",items:["name","phone","email"],
+  note:"회사 설명으로는 아이디·비밀번호, 구매 내역, 카드 결제 정보는 유출되지 않았습니다. 고객 정보는 대부분 휴대폰 번호였고, 이름과 번호가 함께 털린 고객은 61건으로 파악됐습니다.",
+  src:[{n:"전자신문, 2026-12-05",u:"https://www.etnews.com/20261205000090"}],
+  calm:"비밀번호와 카드 정보가 빠졌다면 할 일은 많지 않습니다. 사칭 문자만 조심하면 됩니다."},
+ {id:"post",name:"인터넷우체국 (우정사업본부)",date:"2026-11-28 첫 공지, 11-30 전체 집계",scale:"73만여 명 (우정사업본부 2026-11-30 발표)",items:["name","addr","phone"],
+  note:"2026년 11월 17일부터 24일까지 8일간 '수취인 배달장소 변경서비스'를 통해 우편물 발송인·수취인의 이름·주소·전화번호가 유출됐습니다. 처음 하루치 집계(11만3천여 명)에서 전체 집계 73만여 명으로 늘었습니다. 우정사업본부는 금융정보는 포함되지 않았다고 밝혔습니다.",
+  src:[{n:"연합뉴스, 2026-11-30",u:"https://www.yna.co.kr/view/AKR20261130168401017"}],
+  calm:"이름·주소·전화번호 조합은 '등기·택배 사칭' 연락에 쓰이기 쉽습니다. 링크와 전화 확인 요구만 거절하면 됩니다."},
+ {id:"amanda",name:"소개팅 앱 아만다",date:"2026-12-01 공지, 12-03 갱신",scale:"규모 미공개",items:["phone","email","name","pw","idcard","contacts"],
+  note:"공지 갱신으로 본인인증용 셀카, 등록한 지인 연락처, 채팅 메시지까지 유출 범위가 넓어졌습니다. 암호화된 비밀번호와 로그인 인증값도 포함됐습니다.",
+  src:[{n:"데일리시큐, 2026-12-06",u:"https://www.dailysecu.com/news/articleView.html?idxno=210007"}],
+  calm:"털린 항목이 많은 사고입니다. 비밀번호 변경과 지인 안내를 먼저 하세요."}
+];
+const LOG=[
+ {d:"2026-12-05",org:"11번가",scale:"7,485명",items:["name","phone","email"],src:"전자신문"},
+ {d:"2026-12-01~03",org:"소개팅 앱 아만다",scale:"미공개",items:["phone","email","name","pw","idcard","contacts"],src:"데일리시큐"},
+ {d:"2026-12-01",org:"NH투자증권",scale:"보도마다 다름 (7,961명 / 5,102명)",items:["name","acct"],src:"언론 보도 (계좌번호 포함 보도)"},
+ {d:"2026-12-01",org:"심리상담 서비스 트로스트",scale:"미공개",items:["health"],src:"언론 보도"},
+ {d:"2026-11-30",org:"알뜰폰 프리티 (프리텔레콤)",scale:"5만7,731명",items:["name","addr","phone","rrn","acct","card"],src:"언론 보도 (주민번호·계좌·카드번호는 암호화 상태로 발표)"},
+ {d:"2026-11-29",org:"음원 플랫폼 오로라 (다날엔터)",scale:"2,625명",items:["rrn","acct","name"],src:"언론 보도"},
+ {d:"2026-11-28~30",org:"인터넷우체국 (우정사업본부)",scale:"73만여 명",items:["name","addr","phone"],src:"우정사업본부 발표 (연합뉴스 등)"},
+ {d:"2026-11-27",org:"굿닥 (병원 예약)",scale:"9만3,332명",items:["name","phone","addr","health"],src:"언론 보도"},
+ {d:"2026-11-25~30",org:"모바일 청첩장 (바른컴퍼니)",scale:"미공개",items:["name","phone","acct"],src:"언론 보도 (축의금 계좌·사진 포함)"}
+];
+
+// ---------- 공통 ----------
+const $=s=>document.querySelector(s);
+function go(p){document.querySelectorAll("section.page").forEach(s=>s.classList.toggle("on",s.id==="p-"+p));document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.p===p));history.replaceState(null,"","#"+p);window.scrollTo(0,0)}
+document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>go(b.dataset.p));
+document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g){go(g.dataset.go)}});
+$("#bigBtn").onclick=()=>{const on=document.documentElement.classList.toggle("big");$("#bigBtn").textContent=on?"글씨 보통":"글씨 크게";$("#bigBtn").setAttribute("aria-pressed",on)};
+function toast(t){const x=$("#toast");x.textContent=t;x.style.display="block";setTimeout(()=>x.style.display="none",1800)}
+const itemName=id=>ITEMS.find(i=>i.id===id)?.t||id;
+const tagHtml=ids=>ids.map(i=>`<span class="tag ${["pw","rrn","acct","card","idcard"].includes(i)?"r":["health","contacts"].includes(i)?"a":""}">${itemName(i)}</span>`).join("");
+
+function picker(el,list,type,name){el.innerHTML=list.map(o=>`<label><input type="${type}" name="${name}" value="${o.id}"><span><b>${o.t}</b>${o.d?`<br><span class="muted">${o.d}</span>`:""}</span></label>`).join("");
+ el.addEventListener("change",()=>{
+  if(name==="emerg"){const none=el.querySelector('input[value=none]');const ev=event.target;if(ev.value==="none"&&ev.checked)el.querySelectorAll("input").forEach(i=>{if(i.value!=="none")i.checked=false});else if(ev.checked)none.checked=false}
+  el.querySelectorAll("label").forEach(l=>l.classList.toggle("on",l.querySelector("input").checked))})}
+picker($("#pickEmerg"),EMERG,"checkbox","emerg");
+picker($("#pickItems"),ITEMS,"checkbox","items");
+picker($("#pickWho"),WHO,"radio","who");
+$("#pickWho").querySelector("input").checked=true;$("#pickWho").querySelector("label").classList.add("on");
+
+const vals=n=>[...document.querySelectorAll(`input[name=${n}]:checked`)].map(i=>i.value);
+function setPick(items,emerg){document.querySelectorAll("input[name=items],input[name=emerg]").forEach(i=>{i.checked=(i.name==="items"?items:emerg).includes(i.value);i.closest("label").classList.toggle("on",i.checked)})}
+
+// ---------- 진단 엔진 ----------
+function plan(items,emerg){
+ const keys=new Set(["notice"]);
+ emerg.forEach(e=>(EMAP[e]||[]).forEach(k=>keys.add(k)));
+ items.forEach(i=>(MAP[i]||[]).forEach(k=>keys.add(k)));
+ if(items.some(i=>["pw","rrn","idcard","email"].includes(i)))keys.add("eprivacy");
+ const list=[...keys].map(k=>({k,...ACT[k]})).sort((a,b)=>a.p-b.p);
+ const mins=list.reduce((s,a)=>s+a.m,0);
+ const showAd=list.some(a=>a.ad)||items.includes("email");
+ return {list,mins,showAd};
+}
+function render(){
+ const items=vals("items"),emerg=vals("emerg"),who=vals("who")[0]||"me";
+ if(!items.length&&!emerg.filter(e=>e!=="none").length){toast("털린 항목을 하나 이상 골라 주세요");return}
+ const {list,mins,showAd}=plan(items,emerg);
+ const urgent=list.filter(a=>a.u).length;
+ let acc=0,first=0;for(const a of list){if(acc+a.m>10&&first>0)break;acc+=a.m;first++}
+ const whoT={me:"",parent:"부모님 것을 확인하신다면, 아래 목록을 복사해 보내 드리고 통화하면서 하나씩 같이 하시는 편이 빠릅니다. ",child:"자녀 것을 확인하신다면, 미성년자 본인인증이 필요한 서비스는 보호자 확인이 필요할 수 있습니다. "}[who];
+ $("#resTitle").textContent=urgent?"지금 바로 할 일부터":"지금 할 일";
+ $("#resSummary").className=urgent?"alert":"okbox";
+ $("#resSummary").innerHTML=`${urgent?`<b>급한 일 ${urgent}개를 맨 위에 두었습니다. 위에서부터 하세요.</b><br>`:""}<b>처음 10분 안에는 1~${first}번</b>까지만 하시면 됩니다. 나머지는 오늘 안에 천천히 하세요. (전체 ${list.length}개, 약 ${mins}분)<br> 고르신 항목: ${tagHtml(items)||"없음"}<br>${whoT}`;
+ $("#resList").innerHTML=list.map((a,i)=>`<li class="${a.u?"urgent":""}"><label><input type="checkbox" class="chk"><span class="step-n">${i+1}</span><b>${a.t}</b></label><div>${a.h}</div>${a.l?`<div style="margin-top:6px">${a.l.map(x=>`<a href="${LINKS[x].u}" target="_blank" rel="noopener">${LINKS[x].n}</a> <span class="meta">(${LINKS[x].by}, 무료)</span>`).join("<br>")}</div>`:""}<div class="meta">약 ${a.m}분</div></li>`).join("");
+ $("#resList").querySelectorAll(".chk").forEach(c=>c.onchange=()=>c.closest("li").classList.toggle("done",c.checked));
+ $("#resAd").innerHTML=showAd?`<div class="ad" style="margin-top:14px"><span class="lbl">광고 · 제휴 표시</span><br><b>비밀번호를 사이트마다 다르게 쓰는 가장 쉬운 방법</b><br><span class="muted">무료 기능(휴대폰·브라우저 비밀번호 저장)으로 먼저 시작하세요. 더 편한 도구가 필요하면 비교표를 보세요. 비교표 일부 링크는 제휴 링크이며, 가입 시 운영자가 수수료를 받을 수 있습니다.</span><br><button class="cta ghost" data-go="tools" style="margin-top:8px">비밀번호 도구 비교 보기</button></div>`:"";
+ $("#result").style.display="block";
+ window._last={list,items,mins,who};
+ $("#result").scrollIntoView({behavior:"smooth"});
+}
+$("#runBtn").onclick=render;
+$("#resetBtn").onclick=()=>{setPick([],[]);$("#result").style.display="none"};
+$("#copyBtn").onclick=()=>{const L=window._last;if(!L)return;
+ const txt=`[유출 대응 할 일] 털린 항목: ${L.items.map(itemName).join(", ")||"-"}\n약 ${L.mins}분, 위에서부터 하세요.\n\n`+L.list.map((a,i)=>`${i+1}. ${a.t}${a.l?"\n   "+a.l.map(x=>LINKS[x].n+" "+LINKS[x].u).join("\n   "):""}`).join("\n")+`\n\n※ 문자 속 링크는 누르지 마세요. 헷갈리면 118, 금융 피해는 1332.`;
+ navigator.clipboard?.writeText(txt).then(()=>toast("복사했어요. 단톡방에 붙여 넣으세요"),()=>toast("복사가 막혔어요"))};
+$("#printBtn").onclick=()=>{document.querySelectorAll("section.page").forEach(s=>s.classList.remove("print"));$("#p-check").classList.add("print");window.print()};
+
+// ---------- 사고별 ----------
+function caseView(id){const c=CASES.find(x=>x.id===id);
+ $("#caseTabs").querySelectorAll("button").forEach(b=>{b.className="cta "+(b.dataset.c===id?"":"ghost")});
+ const {list,mins}=plan(c.items,[]);
+ $("#caseBody").innerHTML=`<div class="card"><h2 style="margin-top:0">${c.name} 개인정보 유출, 지금 할 일</h2>
+ <p class="muted">${c.date} · 규모: ${c.scale}</p>
+ <p>털린 항목: ${tagHtml(c.items)}</p>
+ <p>${c.note}</p>
+ <div class="okbox">${c.calm}</div>
+ <h3 style="margin-top:16px">할 일 ${list.length}개 · 약 ${mins}분</h3>
+ <ol class="todo">${list.map((a,i)=>`<li><span class="step-n">${i+1}</span><b>${a.t}</b><div class="muted">${a.h}</div>${a.l?`<div>${a.l.map(x=>`<a href="${LINKS[x].u}" target="_blank" rel="noopener">${LINKS[x].n}</a>`).join(" · ")}</div>`:""}</li>`).join("")}</ol>
+ <p class="muted">출처: ${c.src.map(s=>s.u?`<a href="${s.u}" target="_blank" rel="noopener">${s.n}</a>`:s.n).join(", ")} · 정리 2026-12-08</p>
+ <button class="cta" onclick="setPick(${JSON.stringify(c.items).replace(/"/g,"&quot;")},[]);go('check');render()">이 항목으로 내 진단 열기</button></div>`}
+$("#caseTabs").innerHTML=CASES.map(c=>`<button class="cta ghost" data-c="${c.id}">${c.name}</button>`).join("");
+$("#caseTabs").querySelectorAll("button").forEach(b=>b.onclick=()=>caseView(b.dataset.c));
+caseView(CASES[0].id);
+$("#homeCases").innerHTML=CASES.map(c=>`<div class="card"><h3>${c.name}</h3><p class="muted">${c.date} · ${c.scale}</p><p>${tagHtml(c.items)}</p><button class="cta ghost" onclick="go('case');caseView('${c.id}')">할 일 보기</button></div>`).join("");
+
+// ---------- 일지 ----------
+$("#logTable").innerHTML=`<tr><th>날짜</th><th>회사</th><th>규모</th><th>털린 항목</th><th>근거</th><th></th></tr>`+LOG.map((r,i)=>`<tr><td>${r.d}</td><td><b>${r.org}</b></td><td>${r.scale}</td><td>${tagHtml(r.items)}</td><td class="muted">${r.src}</td><td><button class="cta ghost" style="padding:6px 10px;font-size:.85rem" data-log="${i}">진단</button></td></tr>`).join("");
+$("#logTable").addEventListener("click",e=>{const b=e.target.closest("[data-log]");if(!b)return;setPick(LOG[+b.dataset.log].items,[]);go("check");render()});
+
+// 해시로 시작 페이지
+const h=location.hash.slice(1);if(h&&document.getElementById("p-"+h))go(h);
+</script>
+</body>
+</html>
